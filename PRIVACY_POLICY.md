@@ -69,8 +69,7 @@ We may update this policy occasionally. Significant changes will be announced vi
 
 ## Contact
 For privacy concerns or data deletion requests:
-- GitHub: https://github.com/nehrisavas/AIDetectorVideo
-- Email: [your-email@example.com]
+- Email: [nehrisavas@gmail.com]
 
 ---
 
